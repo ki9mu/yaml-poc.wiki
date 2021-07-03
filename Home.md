@@ -1,1 +1,1 @@
-Welcome to the yaml-poc wiki!
+当前poc缺少指纹验证，各大poc格式层出不穷，就有了这个想法
